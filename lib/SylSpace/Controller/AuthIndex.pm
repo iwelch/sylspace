@@ -12,7 +12,7 @@ use SylSpace::Model::Model qw(bioiscomplete userexists usernew);
 
 ################################################################
 #  gets in /auth/: authenticator bioform goclass index.html index sendmail/callback settimeout test userenrollform;
-#  posts in /auth/: biosave localverify sendmail/authenticate userenrollsave
+#  posts in /auth/: biosave sendmail/authenticate userenrollsave
 ################
 
 my $authroot= sub {

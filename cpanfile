@@ -34,3 +34,5 @@ requires 'Try::Tiny';
 requires 'YAML';
 requires 'YAML::Tiny';
 requires 'common::sense';
+requires 'Data::Dumper::Concise';
+requires 'Tie::IxHash';

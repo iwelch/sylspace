@@ -86,7 +86,7 @@ sub standard {
   if ($course eq 'auth') {
     ## already in //auth.$domain/...  --> never redirect, always allowed
     my @authallowedurls= qw(/auth/index /auth /logout /auth/logout /auth/facebook
-			/auth/localverify /auth/userenrollsave /auth/userenrollsave
+			/auth/userenrollsave /auth/userenrollsave
 			/auth/biosave /auth/settimeout /auth/dani);
     foreach my $au (@authallowedurls) {
       return 'auth' if $cururl =~ m{^$au};
